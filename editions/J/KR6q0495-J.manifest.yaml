@@ -19,11 +19,11 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0495_000-J.yaml, hash: 'sha256:d95753c3d1714c4c510f7978ff01457faa17ea24d5059c324e978274a89131c8'}
+  - {seq: 0, filename: KR6q0495_000-J.yaml, hash: 'sha256:d6ee51b308221240d1fbf96aa14b42285b8dd974be07761658f42eeefda56140'}
   - {seq: 1, filename: KR6q0495_001-J.yaml, hash: 'sha256:c6d104c491e1c1beb6d57e76051fcab8d3106b5f6f5da509fbd2b0939188b57e'}
   - {seq: 2, filename: KR6q0495_002-J.yaml, hash: 'sha256:3c79ce1dda2dc24fe84e70db5f47d56d9b9797fe34d37e1286c31953cb896346'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0495_000-J.markers.yaml, hash: 'sha256:08e63e52466d3d12cb9d266c4d95c5dc4f330d5e41052df1b375541398d23b6f'}
+  - {seq: 0, role: markers, filename: assets/KR6q0495_000-J.markers.yaml, hash: 'sha256:66f6a981659997ca7e336d637c6a3658e795b6ebcf99ec803629bda9c6ab5667'}
   - {seq: 1, role: markers, filename: assets/KR6q0495_001-J.markers.yaml, hash: 'sha256:b91637fbd65e7f5f06d52a8c15ddd11eb2e1a2f6e8878b6787c1ae5877a3a361'}
   - {seq: 2, role: markers, filename: assets/KR6q0495_002-J.markers.yaml, hash: 'sha256:6668cc36b642befd62dcf207f238e8d29d3dc8937ded38c9f42b53e94273b084'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0495_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0495_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 方叔壯序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0495_J_000-mulu-3
     span:
-    - front
+    - body
     - 346
     - 346
   label: 韓世琦序
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0495_J_000-mulu-4
     span:
-    - front
+    - body
     - 664
     - 664
   label: 張尚序
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0495_J_000-mulu-5
     span:
-    - front
+    - body
     - 1088
     - 1088
   label: 目錄
@@ -81,7 +81,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0495_J_000-mulu-6
     span:
-    - front
+    - body
     - 1194
     - 1194
   label: 請啟
@@ -817,4 +817,4 @@ table_of_contents:
   label: 塔銘
   type: mulu
   level: 1
-hash: sha256:2c08c4682decf94a6aafe65c42e4fa0c249f8007f3775068543eb43836ee0674
+hash: sha256:c31139d2947396aba4bf149a60efba531c20b138db4f3f6d51066c99096aa03e
